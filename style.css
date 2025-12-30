@@ -1,0 +1,208 @@
+body {
+  background-image: url("bg_img.jpg");
+  background-position: center;
+  height: 100vh;
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #fff; /* default white text for readability */
+}
+h1 {
+  text-align: center;
+  color: #fff; /* make heading pop */
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+  margin-top: 20px;
+  font-size: 3em;
+}
+#add-book-btn {
+  background-color: #ff6f91;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1em;
+  float: right; /* aligns right */
+ margin-right: 500px;
+  transition: all 0.3s ease;
+}
+#add-book-btn:hover {
+  background-color: #ff4f70;
+  transform: scale(1.05);
+}
+li {
+  list-style: none;
+  width: 300px;
+  height: auto;
+  background-color: rgba(255, 255, 255, 0.7); /* semi-transparent white */
+  color: #333;
+  margin: 20px;
+  border-radius: 15px;
+  border: 2px solid #d07a8e;
+  padding: 15px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+li {
+  background: linear-gradient(145deg, #ffe6eb, #ffd6e0);
+}
+
+li:hover {
+  transform: translateY(-5px);
+}
+ul {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+}
+
+.read-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.read-text {
+  font-weight: bold;
+  width: 30px;
+}
+
+.switch {
+  width: 44px;
+  height: 22px;
+  background: #ccc;
+  border-radius: 11px;
+  position: relative;
+  transition: background 0.3s;
+}
+
+.knob {
+  width: 18px;
+  height: 18px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.3s;
+}
+
+.read-toggle.active .switch {
+  background: #4caf50;
+}
+
+.read-toggle.active .knob {
+  transform: translateX(22px);
+}
+
+dialog {
+  border: none;
+  border-radius: 8px;
+  padding: 20px;
+  width: 300px;
+}
+menu {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+dialog {
+  border: none;
+  border-radius: 12px;
+  padding: 20px;
+  width: 320px;
+  background-color: rgba(255, 255, 255, 0.75);
+  color: #333;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+dialog h3 {
+  margin-top: 0;
+  color: #ff6f91;
+  text-align: center;
+}
+
+dialog input {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+dialog input:focus {
+  border-color: #ff6f91;
+  box-shadow: 0 0 5px rgba(255,111,145,0.5);
+}
+
+menu button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+menu #cancel-btn {
+  background-color: #ccc;
+  color: #333;
+}
+
+menu #cancel-btn:hover {
+  background-color: #bbb;
+}
+
+menu button[type="submit"] {
+  background-color: #ff6f91;
+  color: #fff;
+}
+
+menu button[type="submit"]:hover {
+  background-color: #ff4f70;
+}
+
+li strong {
+  display: block;
+  font-size: 1.2em;
+  margin-bottom: 8px;
+  color: #ff4f70;
+  text-align: center;
+}
+
+.book-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.95em;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.book-info span {
+  display: block;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto; /* pushes actions to bottom */
+}
+
+.remove-btn {
+  background-color: #ff6f91;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 0.9em;
+  transition: all 0.3s ease;
+}
+
+.remove-btn:hover {
+  background-color: #ff4f70;
+  transform: scale(1.05);
+}
