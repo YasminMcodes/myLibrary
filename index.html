@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <h1>My Library</h1>
+    <div class="container">
+        <button id="add-book-btn">Add Book</button>
+        <dialog id="book-dialog">
+  <form method="dialog" id="book-form">
+    <h3>Add a new book</h3>
+    <label>
+      Title:
+      <input type="text" name="title" required>
+    </label><br>
+    <label>
+      Author:
+      <input type="text" name="author" required>
+    </label><br>
+    <label>
+      Pages:
+      <input type="number" name="pages" required min="1">
+    </label><br>
+    <menu>
+      <button id="cancel-btn">Cancel</button>
+      <button type="submit">Add Book</button>
+    </menu>
+  </form>
+</dialog>
+        <div class="cards">
+            <ul id="List">
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
