@@ -1,25 +1,12 @@
 let myLibrary = [];
 
-function Book(title, author, pages, read) {
+function Book(title, author, pages) {
     this.title = title;
     this.author = author;
     this.pages = pages;
-    this.read = false;
     this.id = crypto.randomUUID();
-    this.info = function () {
-        return `${this.title} by ${this.author}, ${this.pages} pages, read: ${this.read}`
-    }
 }
 
-function addBook(title, author, pages, read) {
-    title = prompt("Enter book title:");
-    author = prompt("Enter author name:");
-    pages = prompt("Enter number of pages:");
-
-    book = new Book(title, author, pages, read);
-    myLibrary.push(book);
-    displayBooks();
-}
 
 function displayBooks() {
     const ul = document.getElementById("List");
@@ -100,5 +87,5 @@ bookForm.addEventListener("submit", (e) => {
 })
 
 document.getElementById("cancel-btn").addEventListener("click", () => {
-  bookDialog.close();
+    bookDialog.close();
 });
