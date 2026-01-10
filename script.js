@@ -89,3 +89,21 @@ bookForm.addEventListener("submit", (e) => {
 document.getElementById("cancel-btn").addEventListener("click", () => {
     bookDialog.close();
 });
+
+const form = document.getElementById("book-form");
+const titleInput = document.getElementById("title");
+const authorInput = document.getElementById("author");
+const pagesInput = document.getElementById("pages");
+
+authorInput.addEventListener("invalid", (event) => {
+    authorInput.setCustomValidity("The author name must be filled!");
+});
+
+titleInput.addEventListener("invalid", (event) => {
+    titleInput.setCustomValidity("The book title must be filled!");
+});
+
+pagesInput.addEventListener("invalid", (event) => {
+    pagesInput.setCustomValidity("The number of pages must be filled!");
+});
+

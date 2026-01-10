@@ -14,23 +14,23 @@
     <div class="container">
         <button id="add-book-btn">Add Book</button>
         <dialog id="book-dialog">
-  <form method="dialog" id="book-form">
+  <form method="dialog" id="book-form" >
     <h3>Add a new book</h3>
     <label>
       Title:
-      <input type="text" name="title" required>
+      <input type="text" name="title" id="title" required>
     </label><br>
     <label>
       Author:
-      <input type="text" name="author" required>
+      <input type="text" name="author" id="author" required>
     </label><br>
     <label>
       Pages:
-      <input type="number" name="pages" required min="1">
+      <input type="number" name="pages" id="pages" min="1" required>
     </label><br>
     <menu>
       <button id="cancel-btn">Cancel</button>
-      <button type="submit">Add Book</button>
+      <button type="submit" id="submit-btn">Add Book</button>
     </menu>
   </form>
 </dialog>
@@ -40,7 +40,7 @@
         </div>
     </div>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </body>
 
 </html>
